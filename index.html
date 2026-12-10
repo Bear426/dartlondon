@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>London 16–19 december</title>
+<meta name="claude:search" content="Reseplanerare för en gruppresa från Göteborg till London 16–19 december. Visar dagsschema med avresetider, kartlänkar, flygtider, bagageregler per resenär och en checklista att bocka av före resan. Grönt rubrikband i darttema med en linje av hållplatser över resans alla stopp, som en reseplan, tunnelbanekarta eller sportgrafik.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a trip plan for five friends, practical and a little festive
+   IDEA darts-championship broadcast graphics: the trip as one line of targets, each day a stretch of it
+   PICTURE green band with the whole trip as a line of bullseyes, next stop pulsing, a dartboard double-ring stripe below
+   COLOUR championship green band, white ground, near-black ink, dartboard red for warnings and bulls
+   TYPE Barlow Condensed 800 for times and titles + Inter text
+   LAYOUT laptop: date column left, schedule right; phone: stacked, times hanging left */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1410);--ink:light-dark(#0f1913,#eef4f0);--mute:light-dark(#55615a,#9fb1a6);--line:light-dark(#dde7e1,#21302a);--soft:light-dark(#f0f6f2,#15211b);--brand:light-dark(#00703c,#00532e);--rt:light-dark(#006a38,#5fe09b);--grn:light-dark(#0a7440,#5fe09b);--tint:light-dark(#e6f4eb,#11291c);--hot:light-dark(#d4111e,#ff7d87);--hotbg:light-dark(#fdeced,#2b1416)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.t,.num{font-family:'Barlow Condensed','Barlow Condensed',system-ui,sans-serif;letter-spacing:0}
+a{color:var(--rt)}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.w{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--brand);color:#fff;padding-bottom:34px;position:relative}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;background:repeating-linear-gradient(90deg,var(--hot) 0 40px,#0f1913 40px 43px,#25b062 43px 83px,#0f1913 83px 86px)}
+.top{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end;justify-content:space-between}
+.hero h1{font-size:clamp(44px,7vw,72px);font-weight:800;font-style:italic;line-height:.98;margin:0;text-wrap:balance}
+.hero p{margin:10px 0 0;max-width:56ch;color:#fff;opacity:.92}
+.cd{background:#fff;color:#0f1913;border-radius:14px;padding:14px 18px;min-width:230px;box-shadow:0 6px 0 #0002}
+.cd span{display:block;font-size:14px;color:#55615a}
+.cd strong{display:block;font:800 clamp(34px,4.6vw,46px)/1.02 'Barlow Condensed',system-ui,sans-serif;white-space:nowrap;color:#00703c}
+.route{list-style:none;margin:30px 0 0;padding:0 0 12px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(100px,1fr);overflow-x:auto;scrollbar-width:thin}
+.route li{position:relative;padding:26px 10px 0 0}
+.route li::before{content:"";position:absolute;left:0;right:0;top:34px;height:4px;background:#ffffffa0}
+.route li:first-child::before{left:9px}.route li:last-child::before{right:calc(100% - 9px)}
+.route a{color:#fff;text-decoration:none;display:block}
+.route .dd{position:absolute;top:0;left:0;font-size:13px;font-weight:600;white-space:nowrap}
+.route i{display:block;position:relative;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle,var(--hot) 0 3px,#25b062 3.5px 100%);border:3px solid #fff;margin-bottom:10px}
+.route .air i{border-radius:4px;background:var(--brand);border-width:4px}
+.route b{display:block;font-size:15px;line-height:1.2}
+.route small{font-size:13px;opacity:.85}
+.route .past{opacity:.5}
+.route .next i{background:radial-gradient(circle,var(--hot) 0 4px,#fff 4.5px 100%);animation:pulse 1.6s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #fffc}100%{box-shadow:0 0 0 14px #fff0}}
+</style>
+<header class="band hero">
+ <div class="w">
+  <div class="top">
+   <div>
+    <h1>London <span style="white-space:nowrap">16–19 december</span></h1>
+    <p>Fem resenärer, tre nätter i Hampstead. Curry på The Rajdoot, VM i dart på Alexandra Palace, julshopping och Natural History Museum.</p>
+   </div>
+   <div class="cd" aria-live="polite"><span id="cdl">Avresa om</span><strong id="cdv">6 dagar</strong><span id="cdn">Ons 16 dec 09:30 från Göteborg C</span></div>
+  </div>
+  <ol class="route" aria-label="Resans stopp">
+   <li data-t="2026-12-16T09:30:00+01:00"><a href="#dag-16"><span class="dd">Ons 16</span><i></i><b>Göteborg C</b><small>09:30</small></a></li>
+   <li class="air" data-t="2026-12-16T12:30:00+01:00"><a href="#dag-16"><i></i><b>Landvetter</b><small>12:30</small></a></li>
+   <li class="air" data-t="2026-12-16T13:25:00+00:00"><a href="#dag-16"><i></i><b>Stansted</b><small>13:25</small></a></li>
+   <li data-t="2026-12-16T15:45:00+00:00"><a href="#dag-16"><i></i><b>Hotellet</b><small>ca 15:45</small></a></li>
+   <li data-t="2026-12-16T18:30:00+00:00"><a href="#dag-16"><i></i><b>The Rajdoot</b><small>18:30</small></a></li>
+   <li data-t="2026-12-17T15:00:00+00:00"><a href="#dag-17"><span class="dd">Tor 17</span><i></i><b>Dartpub</b><small>15:00</small></a></li>
+   <li data-t="2026-12-17T19:00:00+00:00"><a href="#dag-17"><i></i><b>Ally Pally</b><small>19:00</small></a></li>
+   <li data-t="2026-12-18T10:15:00+00:00"><a href="#dag-18"><span class="dd">Fre 18</span><i></i><b>Oxford Street</b><small>10:15</small></a></li>
+   <li data-t="2026-12-18T14:00:00+00:00"><a href="#dag-18"><i></i><b>Natural History Museum</b><small>14:00</small></a></li>
+   <li class="air" data-t="2026-12-19T12:05:00+00:00"><a href="#dag-19"><span class="dd">Lör 19</span><i></i><b>Stansted</b><small>12:05</small></a></li>
+   <li class="air" data-t="2026-12-19T14:55:00+01:00"><a href="#dag-19"><i></i><b>Landvetter</b><small>14:55</small></a></li>
+  </ol>
+ </div>
+</header>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .w{display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);scrollbar-width:none}
+.nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:999px;white-space:nowrap}
+.nav a:hover,.nav a:focus-visible{background:var(--soft)}
+.nav a.today{background:var(--brand);color:#fff}
+</style>
+<nav class="nav" aria-label="Avsnitt"><div class="w" style="padding-inline:0">
+ <a href="#fore">Före resan</a><a href="#dag-16" data-d="2026-12-16">Ons 16</a><a href="#dag-17" data-d="2026-12-17">Tor 17</a><a href="#dag-18" data-d="2026-12-18">Fre 18</a><a href="#dag-19" data-d="2026-12-19">Lör 19</a><a href="#bra">Bra att veta</a><a href="#platser">Platser</a>
+</div></nav>
+
+<style>
+.sec{border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.3fr);gap:24px 48px}
+.dh{align-self:start;position:sticky;top:76px}
+.num{font-size:88px;font-weight:800;font-style:italic;line-height:.9;color:var(--rt)}
+.wd{font-weight:600;color:var(--mute);margin-top:6px}
+.dh h2{font-size:clamp(30px,3.4vw,40px);line-height:1.02;margin:12px 0 8px;text-wrap:balance}
+.dh p{margin:0;color:var(--mute)}
+.alert{border:2px solid var(--hot);background:var(--hotbg);border-radius:14px;padding:16px 18px;margin-bottom:28px}
+.alert h3{margin:0;font-size:26px;line-height:1.15;color:var(--hot)}.alert h3+h3{margin-top:8px}
+.alert p{margin:0}
+.who{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}
+.who button{font:600 15px Inter,system-ui,sans-serif;min-height:44px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.who button:hover{border-color:var(--rt)}
+.who button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.who button:focus-visible,.chk input:focus-visible{outline:3px solid var(--rt);outline-offset:2px}
+.pp{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:start}
+.lbl{font:700 22px 'Barlow Condensed',system-ui,sans-serif;margin:0}
+.chk{list-style:none;padding:0;margin:8px 0 0}
+.chk label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 10px;padding:10px 0;border-top:1px solid var(--line);cursor:pointer;min-height:44px}
+.chk input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--grn)}
+.chk b{font-weight:600}.chk small{grid-column:2;color:var(--mute);font-size:14px}
+.chk .done b{text-decoration:line-through;text-decoration-color:var(--grn);text-decoration-thickness:2px}
+.prog{height:8px;border-radius:9px;background:var(--soft);margin:10px 0 2px;overflow:hidden}.prog i{display:block;height:100%;width:0;background:var(--grn);transition:width .3s}
+.pc{font-size:14px;color:var(--mute)}
+.bagc{background:var(--soft);border-radius:14px;padding:16px 18px}
+.bagc p{margin:6px 0 0}
+.tbl{overflow-x:auto;margin-top:28px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+tr.me td{background:var(--tint)}
+.yes{color:var(--grn);font-weight:600}.fn{color:var(--mute);font-size:13px}.no{color:var(--mute)}
+.rules{margin:18px 0 0;padding-left:20px}.rules li{margin:6px 0}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.dh{position:static}.num{font-size:60px}.pp{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:14px}.stack td:first-child{display:block;font-weight:600}.stack td:first-child::before{content:none}}
+</style>
+<section class="band sec" id="fore">
+ <div class="w grid">
+  <div class="dh">
+   <div class="num">6</div>
+   <div class="wd">dagar kvar till avresa</div>
+   <h2>Före resan: ETA, appen och incheckning</h2>
+   <p>Välj dig själv och bocka av. Bockarna sparas bara i din egen webbläsare.</p>
+  </div>
+  <div>
+   <div class="alert">
+    <h3>Alla måste ha godkänd UK ETA</h3>
+    <h3>Alla måste ha Ryanair-appen</h3>
+   </div>
+   <p class="lbl">Vem är du?</p>
+   <div class="who" id="who" role="group" aria-label="Välj resenär">
+    <button type="button" data-p="0" aria-pressed="false">William</button>
+    <button type="button" data-p="1" aria-pressed="false">Alexander</button>
+    <button type="button" data-p="2" aria-pressed="false">Linus</button>
+    <button type="button" data-p="3" aria-pressed="false">Björn</button>
+    <button type="button" data-p="4" aria-pressed="false">Robin</button>
+   </div>
+   <div class="pp">
+    <div>
+     <p class="lbl" id="clt">Checklista</p>
+     <div class="prog"><i id="pb"></i></div><div class="pc" id="pc">0 av 8 klara</div>
+     <ul class="chk" id="chk"></ul>
+    </div>
+    <div class="bagc" id="bagc">
+     <p class="lbl">Ditt bagage</p>
+     <p>Välj vem du är ovan så visas vad du får ta med.</p>
+    </div>
+   </div>
+   <div class="tbl">
+    <table class="stack">
+     <thead><tr><th>Resenär</th><th>Liten väska under sätet<br>40×30×20 cm</th><th>Kabinväska 10 kg<br>55×40×20 cm</th><th>Incheckat</th></tr></thead>
+     <tbody id="bags">
+      <tr data-p="0"><td><b>William</b><br><small class="fn">Eric William Baroumas Van Hal</small></td><td data-l="Liten väska" class="yes">Ja</td><td data-l="Kabinväska 10 kg" class="yes">Ja, prioritet</td><td data-l="Incheckat" class="yes">10 kg, allas dartpilar</td></tr>
+      <tr data-p="1"><td><b>Alexander</b><br><small class="fn">John Alexander Baroumas</small></td><td data-l="Liten väska" class="yes">Ja</td><td data-l="Kabinväska 10 kg" class="yes">Ja, prioritet</td><td data-l="Incheckat" class="no">Nej</td></tr>
+      <tr data-p="2"><td><b>Linus</b><br><small class="fn">Linus Eive Sanderg</small></td><td data-l="Liten väska" class="yes">Ja</td><td data-l="Kabinväska 10 kg" class="no">Nej</td><td data-l="Incheckat" class="no">Nej</td></tr>
+      <tr data-p="3"><td><b>Björn</b><br><small class="fn">Berndt Patrick Björn Håman Lindström</small></td><td data-l="Liten väska" class="yes">Ja</td><td data-l="Kabinväska 10 kg" class="yes">Ja, prioritet</td><td data-l="Incheckat" class="no">Nej</td></tr>
+      <tr data-p="4"><td><b>Robin</b><br><small class="fn">Hans Robin Paulsen-Medalen</small></td><td data-l="Liten väska" class="yes">Ja</td><td data-l="Kabinväska 10 kg" class="yes">Ja, prioritet</td><td data-l="Incheckat" class="no">Nej</td></tr>
+     </tbody>
+    </table>
+   </div>
+   <ul class="rules">
+    <li><b>Prioritet och två handbagage:</b> en liten väska under sätet plus en kabinväska på max 10 kg i facket ovanför. Ni boardar först.</li>
+    <li><b>Endast en liten väska (Linus):</b> bara 40×30×20 cm under sätet. En andra väska, eller en för stor, kostar upp till 75 € vid ombordstigningen.</li>
+    <li><b>Dartpilar får inte ligga i handbagaget.</b> Alla pilar åker i Williams incheckade väska. Den lämnas vid bag drop, som stänger 40 min före avgång, och hämtas på bagagebandet.</li>
+    <li><b>Boardingkort finns bara i Ryanair-appen.</b> Utskrivna boardingkort gäller inte längre. Incheckningen stänger 2 h före avgång; missar man den blir det en avgift på flygplatsen.</li>
+    <li><b>Vätskor:</b> räkna med max 100 ml per förpackning i en genomskinlig påse på båda flygplatserna.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<style>
+.sched{list-style:none;padding:0;margin:0}
+.sched>li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:2px 20px;padding:18px 12px 18px 0;border-top:1px solid var(--line);border-radius:4px}
+.sched>li:first-child{border-top:0;padding-top:4px}
+.t{font-size:36px;font-weight:800;line-height:1;white-space:nowrap}
+.tz{display:block;font:13px Inter,system-ui,sans-serif;color:var(--mute);margin-top:6px;letter-spacing:0}
+.sched h3{margin:0;font-size:23px;font-weight:700;line-height:1.15}
+.sched p{margin:6px 0 0;max-width:70ch}
+.tag{display:inline-block;font:600 13px Inter,system-ui,sans-serif;background:var(--brand);color:#fff;border-radius:6px;padding:2px 8px;margin-left:8px;vertical-align:3px;letter-spacing:0}
+.lk{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.lk a{font-size:14px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--ink);white-space:nowrap}
+.lk a:hover,.lk a:focus-visible{border-color:var(--rt);color:var(--rt)}
+.opt{background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:10px}
+.opt p{margin:4px 0 0}
+.sched>li.past{opacity:.55}
+.sched>li.next{background:var(--tint);padding-left:12px;margin-left:-12px}
+.sched>li.next h3::after{content:"Nästa";font:600 13px Inter,system-ui,sans-serif;background:var(--grn);color:var(--bg);border-radius:6px;padding:2px 8px;margin-left:8px;vertical-align:3px}
+details{margin-top:10px}summary{cursor:pointer;font-weight:600;color:var(--rt);min-height:32px}
+details img{display:block;max-width:240px;width:100%;margin-top:10px;border-radius:8px;border:1px solid var(--line);background:#fff}
+@media(max-width:600px){.sched>li{grid-template-columns:66px minmax(0,1fr);gap:2px 12px}.t{font-size:28px}}
+</style>
+<section class="band sec" id="dag-16">
+ <div class="w grid">
+  <div class="dh">
+   <div class="num">16</div><div class="wd">Onsdag december</div>
+   <h2>Resdag och middag på The Rajdoot</h2>
+   <p>Lämna Göteborg 09:30, landa 13:25 London-tid, pub 17:30 och bord för fem 18:30. Klockan ställs en timme bakåt i London.</p>
+  </div>
+  <ol class="sched">
+   <li data-t="2026-12-16T09:30:00+01:00"><div class="t">09:30<span class="tz">svensk tid</span></div><div><h3>Avfärd från Göteborg</h3><p>Flygbussarna från Nils Ericson Terminalen vid Göteborg C, ca 25–30 min till Landvetter. Senast 09:45. Taxi tar ungefär lika lång tid.</p><div class="lk"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Nils+Ericson+Terminalen,+G%C3%B6teborg&amp;destination=G%C3%B6teborg+Landvetter+Airport&amp;travelmode=transit">Vägbeskrivning</a></div></div></li>
+   <li data-t="2026-12-16T10:30:00+01:00"><div class="t">10:30<span class="tz">svensk tid</span></div><div><h3>På Landvetter, 2 timmar före</h3><p>William lämnar dartväskan vid Ryanairs bag drop (stänger 11:50). Alla andra går direkt till säkerhetskontrollen med boardingkortet i appen.</p></div></li>
+   <li data-t="2026-12-16T12:30:00+01:00"><div class="t">12:30<span class="tz">svensk tid</span></div><div><h3>Flyget lyfter<span class="tag">FR965</span></h3><p>Göteborg Landvetter till London Stansted, 1 h 55 min.</p></div></li>
+   <li data-t="2026-12-16T13:25:00+00:00"><div class="t">13:25<span class="tz">London-tid</span></div><div><h3>Landar på Stansted</h3><p>Passkontroll med pass och godkänd ETA. William hämtar dartväskan på bagagebandet.</p></div></li>
+   <li data-t="2026-12-16T14:20:00+00:00"><div class="t">14:20<span class="tz">London-tid</span></div><div><h3>Stansted Express mot hotellet</h3><p>Stansted Express till Tottenham Hale (ca 37 min). Byt till Victoria line söderut till Highbury &amp; Islington (3 stationer), sedan Overground (Mildmay line västerut) till Finchley Road &amp; Frognal (6 stationer). Totalt ca 1 h 20 min.</p><div class="lk"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=London+Stansted+Airport&amp;destination=Quality+Hotel+Hampstead,+5+Frognal,+London+NW3+6AL&amp;travelmode=transit">Vägbeskrivning Stansted → hotellet</a></div></div></li>
+   <li data-t="2026-12-16T15:45:00+00:00"><div class="t">15:45<span class="tz">ungefär</span></div><div><h3>Incheckning på Quality Hotel Hampstead</h3><p>5 Frognal, London NW3 6AL. Ett par minuters promenad från Finchley Road &amp; Frognal (Overground) och Finchley Road (Jubilee och Metropolitan line).</p><div class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=Quality+Hotel+Hampstead,+5+Frognal,+London+NW3+6AL">Karta: hotellet</a></div></div></li>
+   <li data-t="2026-12-16T17:10:00+00:00"><div class="t">17:10</div><div><h3>Mot Marylebone</h3><p>Metropolitan line (snabbast, utan stopp) eller Jubilee line från Finchley Road till Baker Street, ca 5–8 min, sedan några minuters promenad.</p><div class="lk"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Quality+Hotel+Hampstead,+5+Frognal,+London+NW3+6AL&amp;destination=The+Rajdoot+restaurant+London&amp;travelmode=transit">Vägbeskrivning hotellet → Rajdoot</a></div></div></li>
+   <li data-t="2026-12-16T17:30:00+00:00"><div class="t">17:30</div><div><h3>Pub för ett snack före middagen</h3><p>Två förslag ett par minuter från Rajdoot:</p>
+    <div class="opt"><b>The Barley Mow</b>, 8 Dorset Street. Gammal pub med små avskilda bås.<div class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Barley+Mow,+8+Dorset+Street,+London+W1U+6QW">Karta</a></div></div>
+    <div class="opt"><b>The Prince Regent</b>, Marylebone High Street. Rymligare, bra om det är fullt på Barley Mow.<div class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Prince+Regent,+Marylebone+High+Street,+London">Karta</a> <a href="https://www.google.com/maps/search/?api=1&amp;query=pubs+near+The+Rajdoot+London">Fler pubar nära Rajdoot</a></div></div></div></li>
+   <li data-t="2026-12-16T18:30:00+00:00"><div class="t">18:30</div><div><h3>Middag på The Rajdoot<span class="tag">Bord för 5</span></h3><p>Bokat via TheFork. Vi har utgått från att det är Rajdoot på Paddington Street i Marylebone; kolla adressen i bokningen. Hem efteråt: Baker Street till Finchley Road, 5 min.</p><div class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Rajdoot+restaurant+London">Karta: The Rajdoot</a></div></div></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band sec" id="dag-17">
+ <div class="w grid">
+  <div class="dh">
+   <div class="num">17</div><div class="wd">Torsdag december</div>
+   <h2>Dart hela dagen, VM på Ally Pally 19:00</h2>
+   <p>Fri förmiddag, dart på eftermiddagen och kvällssessionen av Paddy Power World Darts Championship.</p>
+  </div>
+  <ol class="sched">
+   <li data-t="2026-12-17T10:00:00+00:00"><div class="t">10:00</div><div><h3>Sovmorgon och Hampstead</h3><p>Hampstead village och Hampstead Heath ligger nära hotellet. Parliament Hill har en av de bästa utsikterna över London.</p><div class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=Parliament+Hill+Viewpoint+London">Karta: Parliament Hill</a></div></div></li>
+   <li data-t="2026-12-17T15:00:00+00:00"><div class="t">15:00</div><div><h3>Pub med dart</h3><p>Två sätt att göra det:</p>
+    <div class="opt"><b>Flight Club Bloomsbury</b>, social darts med automatisk poängräkning, bar och mat. Boka bana i förväg och kolla öppettider. Man spelar med husets pilar, och Piccadilly line från Holborn går direkt mot Ally Pally.<div class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=Flight+Club+Bloomsbury+London">Karta: Flight Club</a></div></div>
+    <div class="opt"><b>Klassisk pub med dartboard nära hotellet.</b> Ta egna pilar från Williams väska, men lämna dem på hotellet innan Ally Pally. Ring och kolla att tavlan finns och är ledig.<div class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=pub+with+dart+board+near+Finchley+Road+London">Sök pubar med dartboard</a></div></div></div></li>
+   <li data-t="2026-12-17T17:15:00+00:00"><div class="t">17:15</div><div><h3>Mot Alexandra Palace</h3><p>Från Bloomsbury: Piccadilly line Holborn → Wood Green (ca 20 min), sedan buss W3 upp till palatset. Från hotellet: Overground till Highbury &amp; Islington, Great Northern-tåg till Alexandra Palace och ca 15 min promenad uppför backen.</p><div class="lk"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Flight+Club+Bloomsbury+London&amp;destination=Alexandra+Palace,+London+N22+7AY&amp;travelmode=transit">Från Flight Club</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Quality+Hotel+Hampstead,+5+Frognal,+London+NW3+6AL&amp;destination=Alexandra+Palace,+London+N22+7AY&amp;travelmode=transit">Från hotellet</a></div></div></li>
+   <li data-t="2026-12-17T18:00:00+00:00"><div class="t">18:00</div><div><h3>Framme och genom säkerhetskontrollen</h3><p>Kolla insläppstiden på biljetten; kön kan bli lång. Utklädnad är tradition på Ally Pally. Inga egna pilar och så små väskor som möjligt, kolla villkoren på biljetten.</p><div class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=Alexandra+Palace,+London+N22+7AY">Karta: Alexandra Palace</a></div></div></li>
+   <li data-t="2026-12-17T19:00:00+00:00"><div class="t">19:00</div><div><h3>Paddy Power World Darts Championship<span class="tag">Kvällssession</span></h3><p>Alexandra Palace, Alexandra Palace Way, N22 7AY.</p></div></li>
+   <li data-t="2026-12-17T23:00:00+00:00"><div class="t">23:00<span class="tz">ungefär</span></div><div><h3>Hem till hotellet</h3><p>Night Tube går bara fredag och lördag, så kolla sista tåget i Citymapper. Alternativ: buss W3 ner till Wood Green eller Finsbury Park, eller Uber XL / två bilar till hotellet (ca 25–30 min).</p><div class="lk"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Alexandra+Palace,+London+N22+7AY&amp;destination=Quality+Hotel+Hampstead,+5+Frognal,+London+NW3+6AL&amp;travelmode=transit">Vägbeskrivning tillbaka</a></div></div></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band sec" id="dag-18">
+ <div class="w grid">
+  <div class="dh">
+   <div class="num">18</div><div class="wd">Fredag december</div>
+   <h2>Julshopping i centrum, museet 14:00</h2>
+   <p>Oxford Street, Regent Street och Carnaby på förmiddagen, lunch, sedan Piccadilly line till South Kensington. Incheckningen till hemflyget öppnar mitt i shoppingen.</p>
+  </div>
+  <ol class="sched">
+   <li data-t="2026-12-18T09:45:00+00:00"><div class="t">09:45</div><div><h3>Jubilee line till Bond Street</h3><p>Finchley Road → Bond Street, 4 stationer, ca 10 min.</p><div class="lk"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Quality+Hotel+Hampstead,+5+Frognal,+London+NW3+6AL&amp;destination=Bond+Street+Station,+London&amp;travelmode=transit">Vägbeskrivning</a></div></div></li>
+   <li data-t="2026-12-18T10:15:00+00:00"><div class="t">10:15</div><div><h3>Shopping: Oxford Street, Regent Street och Carnaby</h3><p>Selfridges vid Bond Street, österut på Oxford Street till Oxford Circus, ner på Regent Street och in på Carnaby Street och Liberty. Julbelysningen hänger över alla tre gatorna.</p><div class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=Selfridges+London">Selfridges</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Carnaby+Street+London">Carnaby Street</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Liberty+London">Liberty</a></div></div></li>
+   <li data-t="2026-12-18T12:05:00+00:00"><div class="t">12:05</div><div><h3>Checka in till hemflyget<span class="tag">FR966</span></h3><p>Incheckningen i Ryanair-appen öppnar normalt 24 h före avgång. Alla checkar in nu; den stänger lördag 10:05.</p></div></li>
+   <li data-t="2026-12-18T12:30:00+00:00"><div class="t">12:30</div><div><h3>Lunch i Kingly Court</h3><p>Matgård i tre våningar bakom Carnaby Street med många restauranger, lätt att hitta plats för fem.</p><div class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=Kingly+Court+London">Karta: Kingly Court</a></div></div></li>
+   <li data-t="2026-12-18T13:20:00+00:00"><div class="t">13:20</div><div><h3>Piccadilly line till South Kensington</h3><p>Från Piccadilly Circus, 4 stationer, ca 10 min. Följ gångtunneln från stationen mot museerna, ca 5 min.</p><div class="lk"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Piccadilly+Circus+Station,+London&amp;destination=Natural+History+Museum,+Cromwell+Road,+London+SW7+5BD&amp;travelmode=transit">Vägbeskrivning</a></div></div></li>
+   <li data-t="2026-12-18T14:00:00+00:00"><div class="t">14:00</div><div><h3>Natural History Museum<span class="tag">5 vuxna</span></h3><p>South Kensington Admission, Adult + £5 donation × 5. Order-ID <b>8261716</b>. Visa streckkoden i entrén. Missa inte blåvalen Hope i Hintze Hall, dinosauriesalen och rulltrappan genom jordklotet i Earth Hall.</p><div class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=Natural+History+Museum,+Cromwell+Road,+London+SW7+5BD">Karta: museet</a></div><details><summary>Visa biljetten</summary><img src="data:image/png;base64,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" alt="Biljett Natural History Museum 18/12/2026 14:00, order-ID 8261716, 5 vuxna"></details></div></li>
+   <li data-t="2026-12-18T17:00:00+00:00"><div class="t">17:00</div><div><h3>Fri kväll, sedan packa</h3><p>Harrods ligger ca 10 min promenad bort på Brompton Road. Winter Wonderland i Hyde Park har julmarknad och tivoli; boka entré i förväg. Packa på kvällen, vi går tidigt i morgon.</p><div class="lk"><a href="https://www.google.com/maps/search/?api=1&amp;query=Harrods+London">Harrods</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Hyde+Park+Winter+Wonderland">Winter Wonderland</a></div></div></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band sec" id="dag-19">
+ <div class="w grid">
+  <div class="dh">
+   <div class="num">19</div><div class="wd">Lördag december</div>
+   <h2>Hem via Stansted, lämna hotellet 08:00</h2>
+   <p>Två timmar före avgång betyder Stansted 10:05. Helgarbeten på spåren är vanliga på lördagar, så kolla trafiken fredag kväll.</p>
+  </div>
+  <ol class="sched">
+   <li data-t="2026-12-19T07:15:00+00:00"><div class="t">07:15</div><div><h3>Frukost och utcheckning</h3></div></li>
+   <li data-t="2026-12-19T08:00:00+00:00"><div class="t">08:00</div><div><h3>Avfärd från hotellet mot Stansted</h3><p>Overground från Finchley Road &amp; Frognal till Highbury &amp; Islington, Victoria line till Tottenham Hale, Stansted Express till flygplatsen. Ca 1 h 25 min med byten. Senast 08:15.</p><div class="lk"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Quality+Hotel+Hampstead,+5+Frognal,+London+NW3+6AL&amp;destination=London+Stansted+Airport&amp;travelmode=transit">Vägbeskrivning hotellet → Stansted</a></div></div></li>
+   <li data-t="2026-12-19T10:05:00+00:00"><div class="t">10:05</div><div><h3>På Stansted, 2 timmar före</h3><p>William lämnar dartväskan vid bag drop (stänger 11:25). Övriga direkt till säkerhetskontrollen med boardingkortet i appen.</p></div></li>
+   <li data-t="2026-12-19T12:05:00+00:00"><div class="t">12:05<span class="tz">London-tid</span></div><div><h3>Flyget lyfter<span class="tag">FR966</span></h3><p>London Stansted till Göteborg Landvetter, 1 h 50 min.</p></div></li>
+   <li data-t="2026-12-19T14:55:00+01:00"><div class="t">14:55<span class="tz">svensk tid</span></div><div><h3>Landar på Landvetter</h3><p>William hämtar dartväskan. Flygbussarna in till Göteborg C, ca 30 min.</p><div class="lk"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=G%C3%B6teborg+Landvetter+Airport&amp;destination=Nils+Ericson+Terminalen,+G%C3%B6teborg&amp;travelmode=transit">Vägbeskrivning hem</a></div></div></li>
+  </ol>
+ </div>
+</section>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.facts div{padding:14px 0;border-top:1px solid var(--line)}
+.facts h3{margin:0;font-size:22px;font-weight:700}.facts p{margin:4px 0 0}
+@media(max-width:600px){.facts{grid-template-columns:1fr}}
+</style>
+<section class="band sec" id="bra">
+ <div class="w grid">
+  <div class="dh"><h2>Bra att veta i London</h2><p>Det som är lätt att glömma när man väl är där.</p></div>
+  <div class="facts">
+   <div><h3>En timme efter Sverige</h3><p>London ligger en timme efter. Mobilen ställer om själv; tiderna på sidan står i lokal tid.</p></div>
+   <div><h3>Ett kort per person i tunnelbanan</h3><p>Blippa kontaktlöst kort eller mobil på tunnelbana, Overground och buss, samma kort in och ut. Ett kort kan inte betala för flera. Dagstaket gör att man aldrig betalar mer än en dagsbiljett.</p></div>
+   <div><h3>Stansted Express</h3><p>Köp biljett tur och retur i förväg i appen eller online. Tåget går ungefär var 15:e minut.</p></div>
+   <div><h3>Appar som hjälper</h3><p>Citymapper eller TfL Go för realtid och störningar. Uber eller Bolt: fem personer kräver XL eller två bilar.</p></div>
+   <div><h3>Nödnummer 999</h3><p>112 fungerar också.</p></div>
+   <div><h3>Brittiska uttag (typ G)</h3><p>Ta med adapter till laddarna.</p></div>
+   <div><h3>Väder</h3><p>December i London brukar ligga runt 3–9 °C med regn. Vattentät jacka gör mer än paraply.</p></div>
+   <div><h3>Betalning</h3><p>Kort och mobil funkar nästan överallt, även på pubar. Kontanter behövs sällan.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.foot{color:var(--mute);font-size:14px}
+.foot p{margin:0 0 6px;max-width:80ch}
+</style>
+<section class="band sec" id="platser">
+ <div class="w grid">
+  <div class="dh"><h2>Alla platser</h2><p>Tryck på en plats för att öppna den i Google Maps.</p></div>
+  <div class="tbl" style="margin-top:0">
+   <table class="stack">
+    <thead><tr><th>Plats</th><th>Adress</th><th>Närmaste station</th></tr></thead>
+    <tbody>
+     <tr><td><a href="https://www.google.com/maps/search/?api=1&amp;query=Quality+Hotel+Hampstead,+5+Frognal,+London+NW3+6AL">Quality Hotel Hampstead</a></td><td data-l="Adress">5 Frognal, NW3 6AL</td><td data-l="Station">Finchley Road &amp; Frognal, Finchley Road</td></tr>
+     <tr><td><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Rajdoot+restaurant+London">The Rajdoot</a></td><td data-l="Adress">Marylebone, se TheFork</td><td data-l="Station">Baker Street</td></tr>
+     <tr><td><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Barley+Mow,+8+Dorset+Street,+London+W1U+6QW">The Barley Mow</a></td><td data-l="Adress">8 Dorset Street, W1U 6QW</td><td data-l="Station">Baker Street</td></tr>
+     <tr><td><a href="https://www.google.com/maps/search/?api=1&amp;query=Flight+Club+Bloomsbury+London">Flight Club Bloomsbury</a></td><td data-l="Adress">Bloomsbury Way</td><td data-l="Station">Holborn</td></tr>
+     <tr><td><a href="https://www.google.com/maps/search/?api=1&amp;query=Alexandra+Palace,+London+N22+7AY">Alexandra Palace</a></td><td data-l="Adress">Alexandra Palace Way, N22 7AY</td><td data-l="Station">Alexandra Palace, Wood Green + buss W3</td></tr>
+     <tr><td><a href="https://www.google.com/maps/search/?api=1&amp;query=Kingly+Court+London">Kingly Court</a></td><td data-l="Adress">Carnaby, Soho</td><td data-l="Station">Oxford Circus</td></tr>
+     <tr><td><a href="https://www.google.com/maps/search/?api=1&amp;query=Natural+History+Museum,+Cromwell+Road,+London+SW7+5BD">Natural History Museum</a></td><td data-l="Adress">Cromwell Road, SW7 5BD</td><td data-l="Station">South Kensington</td></tr>
+     <tr><td><a href="https://www.google.com/maps/search/?api=1&amp;query=London+Stansted+Airport">London Stansted</a></td><td data-l="Adress">Flygplatsen</td><td data-l="Station">Stansted Express</td></tr>
+     <tr><td><a href="https://www.google.com/maps/search/?api=1&amp;query=G%C3%B6teborg+Landvetter+Airport">Göteborg Landvetter</a></td><td data-l="Adress">Flygplatsen</td><td data-l="Station">Flygbussarna</td></tr>
+    </tbody>
+   </table>
+  </div>
+ </div>
+</section>
+<footer class="band foot"><div class="w">
+ <p>Restider är uppskattningar; kolla Citymapper eller TfL Go samma dag. Rajdoots adress och pubförslagen bygger på att restaurangen ligger i Marylebone, så stäm av mot TheFork-bokningen.</p>
+ <p>Regler för ETA, incheckning och bagage kan ändras; appen UK ETA och Ryanair-appen gäller före den här sidan.</p>
+</div></footer>
+
+<script>
+{
+const P=[
+ {n:'Eric William Baroumas Van Hal',bag:'prio',dart:true},
+ {n:'John Alexander Baroumas',bag:'prio'},
+ {n:'Linus Eive Sanderg',bag:'small'},
+ {n:'Berndt Patrick Björn Håman Lindström',bag:'prio'},
+ {n:'Hans Robin Paulsen-Medalen',bag:'prio'}];
+const BASE=[
+ ['eta','UK ETA godkänd','Appen UK ETA eller gov.uk, ca £16. Kan ta upp till 3 arbetsdagar.'],
+ ['pass','Passet giltigt och packat','Svenskt id-kort räcker inte in i Storbritannien.'],
+ ['app','Ryanair-appen, konto och bokningen tillagd','Boardingkortet finns bara i appen.'],
+ ['ut','Incheckad till FR965 (ut)','Öppnar normalt tis 15 dec 12:30, stänger ons 16 dec 10:30 svensk tid.'],
+ ['hem','Incheckad till FR966 (hem)','Öppnar normalt fre 18 dec 12:05, stänger lör 19 dec 10:05 London-tid.'],
+ ['pay','Kontaktlöst kort eller mobil för kollektivtrafiken','Ett eget kort per person.'],
+ ['sx','Stansted Express-biljett tur och retur','Köp i förväg i appen eller online.'],
+ ['typg','Adapter för brittiska uttag (typ G)','']];
+const K='ldn-dec26';
+let st={who:-1,c:{}};
+try{const s=JSON.parse(localStorage.getItem(K)||'null');if(s&&typeof s==='object'){st.who=Number.isInteger(s.who)?s.who:-1;st.c=s.c&&typeof s.c==='object'?s.c:{}}}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const items=()=>{
+ const p=P[st.who];const L=BASE.slice();
+ if(!p)return L;
+ L.push(p.dart?['dart','Dartväskan packad med allas pilar','10 kg incheckat. Kolla i appen att väskan finns på båda flygen.']:['dart','Mina pilar lämnade till William','Dartpilar får inte ligga i handbagaget.']);
+ L.push(p.bag==='small'?['bag','Allt ryms i en liten väska 40×30×20 cm','Annars upp till 75 € vid ombordstigningen.']:['bag','Kabinväskan max 10 kg och 55×40×20 cm','Plus en liten väska 40×30×20 cm under sätet.']);
+ return L};
+const render=()=>{
+ const key=st.who<0?'x':'p'+st.who;const done=st.c[key]||{};const L=items();
+ document.querySelectorAll('#who button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.p===st.who)));
+ document.querySelectorAll('#bags tr').forEach(r=>r.classList.toggle('me',+r.dataset.p===st.who));
+ document.getElementById('clt').textContent=st.who<0?'Checklista':'Checklista för '+document.querySelector('#who button[data-p="'+st.who+'"]').textContent;
+ document.getElementById('chk').innerHTML=L.map(([id,t,s])=>`<li class="${done[id]?'done':''}"><label><input type="checkbox" data-id="${id}" ${done[id]?'checked':''}><b>${esc(t)}</b>${s?`<small>${esc(s)}</small>`:''}</label></li>`).join('');
+ const n=L.filter(([id])=>done[id]).length;
+ document.getElementById('pc').textContent=n+' av '+L.length+' klara'+(n===L.length?', redo att resa':'');
+ document.getElementById('pb').style.width=(100*n/L.length)+'%';
+ const p=P[st.who],bc=document.getElementById('bagc');
+ if(!p){bc.innerHTML='<p class="lbl">Ditt bagage</p><p>Välj vem du är ovan så visas vad du får ta med.</p>';return}
+ const txt=p.bag==='small'
+  ?'<p><b>Endast en liten väska</b>, max 40×30×20 cm, som ska få plats under sätet framför dig.</p><p>Ingen kabinväska i facket. En andra väska eller en för stor kostar upp till 75 € vid ombordstigningen.</p>'
+  :'<p><b>Prioritet och två handbagage:</b> en liten väska 40×30×20 cm under sätet och en kabinväska på max 10 kg, 55×40×20 cm, i facket.</p><p>Du boardar bland de första.</p>';
+ bc.innerHTML='<p class="lbl">'+esc(document.querySelector('#who button[data-p="'+st.who+'"]').textContent)+'</p><p class="fn" style="margin:0">'+esc(p.n)+'</p>'+txt+(p.dart?'<p><b>Plus 10 kg incheckad väska</b> med allas dartpilar. Lämnas vid bag drop senast 40 min före avgång.</p>':'<p>Dina dartpilar åker i Williams incheckade väska.</p>')};
+document.getElementById('who').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=+b.dataset.p;st.who=st.who===v?-1:v;save();render()});
+document.getElementById('chk').addEventListener('change',e=>{const id=e.target.dataset.id;if(!id)return;const key=st.who<0?'x':'p'+st.who;st.c[key]=st.c[key]||{};st.c[key][id]=e.target.checked;save();render()});
+const dur=ms=>{const m=Math.round(ms/6e4),d=Math.floor(m/1440),h=Math.floor(m%1440/60),mm=m%60;return d>0?d+' d '+h+' h':h>0?h+' h '+mm+' min':mm+' min'};
+const dep=new Date('2026-12-16T09:30:00+01:00').getTime(),end=new Date('2026-12-19T14:55:00+01:00').getTime();
+const mark=sel=>{const now=Date.now();let nx=null;document.querySelectorAll(sel).forEach(el=>{const t=new Date(el.dataset.t).getTime();el.classList.remove('past','next');if(t<now-45*6e4)el.classList.add('past');else if(!nx){nx=el;el.classList.add('next')}});return nx};
+const tick=()=>{
+ const now=Date.now();mark('.route li');const nx=mark('.sched>li');
+ const l=document.getElementById('cdl'),v=document.getElementById('cdv'),n=document.getElementById('cdn');
+ if(now<dep){const d=Math.ceil((dep-now)/864e5);l.textContent='Avresa om';v.textContent=d>1?d+' dagar':dur(dep-now);n.textContent='Ons 16 dec 09:30 från Göteborg C'}
+ else if(now<end+36e5&&nx){const t=new Date(nx.dataset.t).getTime();l.textContent='Nästa';v.textContent=t>now?'om '+dur(t-now):'nu';n.textContent=nx.querySelector('h3').firstChild.textContent+', kl '+nx.querySelector('.t').firstChild.textContent}
+ else{l.textContent='Resan är över';v.textContent='Välkomna hem';n.textContent='16–19 december'}
+ const td=new Date(),ds=td.getFullYear()+'-'+String(td.getMonth()+1).padStart(2,'0')+'-'+String(td.getDate()).padStart(2,'0');
+ document.querySelectorAll('.nav a[data-d]').forEach(a=>a.classList.toggle('today',a.dataset.d===ds));
+ const left=Math.max(0,Math.ceil((dep-now)/864e5)),num=document.querySelector('#fore .num'),wd=document.querySelector('#fore .wd');if(num){num.textContent=now<dep?String(left):'Nu';wd.textContent=now<dep?(left===1?'dag kvar till avresa':'dagar kvar till avresa'):'resan har börjat'}};
+render();tick();setInterval(tick,30000);
+}
+</script>
+</body>
+</html>
